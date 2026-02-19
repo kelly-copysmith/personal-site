@@ -1,0 +1,347 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Kelly Munich – Learning Cursor in Real Time</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&family=Nunito:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-art" aria-hidden="true">
+      <svg class="bg-art-svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="ray-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffd5ec" stop-opacity="0.55" />
+            <stop offset="100%" stop-color="#c8b5ff" stop-opacity="0.35" />
+          </linearGradient>
+          <linearGradient id="fan-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#b4f5e3" stop-opacity="0.45" />
+            <stop offset="100%" stop-color="#ffd5ec" stop-opacity="0.3" />
+          </linearGradient>
+          <linearGradient id="arc-grad" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#c8b5ff" stop-opacity="0.4" />
+            <stop offset="100%" stop-color="#ff5fa2" stop-opacity="0.25" />
+          </linearGradient>
+        </defs>
+        <!-- Sunburst rays, top-right -->
+        <g transform="translate(1100 80)">
+          <line x1="0" y1="0" x2="-120" y2="0" stroke="url(#ray-grad)" stroke-width="2.5" />
+          <line x1="0" y1="0" x2="-106" y2="-53" stroke="url(#ray-grad)" stroke-width="2.5" />
+          <line x1="0" y1="0" x2="-75" y2="-90" stroke="url(#ray-grad)" stroke-width="2.5" />
+          <line x1="0" y1="0" x2="-30" y2="-115" stroke="url(#ray-grad)" stroke-width="2.5" />
+          <line x1="0" y1="0" x2="20" y2="-118" stroke="url(#ray-grad)" stroke-width="2.5" />
+        </g>
+        <!-- Fan arcs, bottom-left -->
+        <path d="M 0 820 Q 180 720 320 900 L 0 900 Z" fill="url(#fan-grad)" />
+        <path d="M 0 780 Q 140 700 260 900 L 0 900 Z" fill="url(#fan-grad)" />
+        <!-- Stepped curve, top-left -->
+        <path d="M 0 0 L 0 200 Q 80 180 120 220 Q 160 260 100 320 L 0 280 Z" fill="url(#arc-grad)" />
+        <!-- Small decorative circle cluster, bottom-right -->
+        <circle cx="1050" cy="780" r="80" fill="#ffd5ec" fill-opacity="0.35" />
+        <circle cx="1080" cy="820" r="50" fill="#c8b5ff" fill-opacity="0.28" />
+        <!-- Chevron accent, left edge -->
+        <path d="M 0 400 L 60 350 L 60 450 Z" fill="#b4f5e3" fill-opacity="0.32" />
+      </svg>
+    </div>
+    <div class="page">
+      <header class="site-header">
+        <div class="brand">
+          <span class="brand-badge">K</span>
+          <div>
+            <div class="brand-name">Kelly Munich</div>
+            <div class="brand-tagline">First-time Cursor explorer</div>
+          </div>
+        </div>
+        <nav class="site-nav">
+          <a href="#about">About</a>
+          <a href="#message">For Shegun</a>
+          <a href="#shegun-suggestions">Shegun’s ideas</a>
+          <a href="#learning-log">Live learning log</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section id="hero" class="hero">
+          <div class="hero-content">
+            <p class="hero-pill">New to coding · New to Cursor · Very excited</p>
+            <h1>Hi, I’m Kelly, and this is my very first Cursor-powered site.</h1>
+            <p class="hero-subtitle">
+              I’m learning how to build on the web from scratch, and I’m using this page
+              as a living, breathing log of what Cursor helps me do.
+            </p>
+            <div class="hero-actions">
+              <a href="#learning-log" class="btn primary">See what I’ve learned so far</a>
+              <a href="#message" class="btn ghost">Read my note to Shegun</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <img
+              class="profile-photo"
+              src="assets/kelly.png"
+              alt="Kelly Munich"
+              width="140"
+              height="140"
+            />
+            <h2>Today’s snapshot</h2>
+            <ul>
+              <li><strong>Status:</strong> First time using Cursor</li>
+              <li><strong>Project:</strong> Building my personal website from zero</li>
+              <li><strong>Focus:</strong> Learning by doing, not just reading</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="about" class="section">
+          <div class="section-header">
+            <h2>Who’s Kelly?</h2>
+            <p>A quick intro while everything is still fresh and new.</p>
+          </div>
+          <div class="grid two">
+            <article class="card">
+              <h3>The human behind the screen</h3>
+              <p>
+                I’m Kelly Munich, and I’m just starting my coding journey. Instead of
+                waiting until I “know enough,” I’m building this site live as I go,
+                letting Cursor guide me through the messy, colorful beginning.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Why I’m using Cursor</h3>
+              <p>
+                Cursor is my pair programmer: I describe what I want, it helps me write
+                and edit the code. Every new capability I unlock here becomes another
+                story I can tell about what I can now build.
+              </p>
+              <p>
+                I’m also using Cursor to explore ways to build a more powerful inbound
+                sales/marketing engine—so I can reduce manual workflows and spend more
+                time on high-impact work.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="message" class="section highlight">
+          <div class="section-header">
+            <h2>Dear Shegun,</h2>
+            <p>A personal note about what you’re looking at.</p>
+          </div>
+          <div class="card">
+            <p>
+              This page is my proof-of-learning. It started as a blank folder on my Mac,
+              and with Cursor’s help I turned it into a real website.
+            </p>
+            <p>
+              Every section, color, and interaction here has been shaped by me asking
+              Cursor, “How do I do this?” and then iterating. As I grow more comfortable,
+              I’ll keep expanding this space to show the tools, patterns, and workflow I
+              can now use in practice.
+            </p>
+            <p>
+              Think of this as my live lab notebook—except a little more bubbly and a lot
+              more pink.
+            </p>
+          </div>
+        </section>
+
+        <section id="shegun-suggestions" class="section">
+          <div class="section-header">
+            <h2>Shegun’s suggestion box</h2>
+            <p>Ideas for what I should try, test, explore, or learn in Cursor.</p>
+          </div>
+          <div class="learning-layout">
+            <div class="card learning-card">
+              <ul id="suggestions-list" class="learning-list"></ul>
+            </div>
+            <div class="card learning-input">
+              <h3>Add a suggestion</h3>
+              <p>
+                If you have a challenge, experiment, or workflow you want me to try in
+                Cursor, drop it here and I’ll work through it.
+              </p>
+              <label class="field">
+                <span>Suggestion</span>
+                <input
+                  id="new-suggestion"
+                  type="text"
+                  placeholder="Example: Build a landing page + opt-in form for a lead magnet."
+                />
+              </label>
+              <button id="add-suggestion-btn" class="btn primary full-width">
+                Save suggestion
+              </button>
+              <p class="hint">Saved in this browser, just like the learning log.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="learning-log" class="section">
+          <div class="section-header">
+            <h2>Live Cursor learning log</h2>
+            <p>
+              Cursor adds new items here as I learn—no manual input needed. This list
+              grows automatically as we work together.
+            </p>
+          </div>
+          <div class="card learning-card">
+            <ul id="learning-list" class="learning-list"></ul>
+          </div>
+        </section>
+
+        <section id="contact" class="section">
+          <div class="section-header">
+            <h2>Stay in the loop</h2>
+            <p>If you’re curious where this goes next, let’s stay connected.</p>
+          </div>
+          <div class="card">
+            <p>
+              You can always reach me at
+              <a href="mailto:kelly@copysmith.ai">kelly@copysmith.ai</a>.
+            </p>
+            <div class="contact-links" role="list">
+              <a
+                role="listitem"
+                class="contact-link"
+                href="https://www.linkedin.com/in/kelly-munich-869086206/"
+                id="linkedin-link"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn
+              </a>
+              <a
+                role="listitem"
+                class="contact-link"
+                href="https://copysmithworkspace.slack.com"
+                id="slack-link"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Slack (Copysmith)
+              </a>
+            </div>
+            <p class="hint">
+              Over time, this section will evolve into a more complete inbound funnel as
+              I layer on more content and automation.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Built by Kelly Munich · Powered by Cursor · Updated as I learn</p>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        const SUGGESTIONS_KEY = "kelly-cursor-shegun-suggestions";
+
+        const LEARNINGS = [
+          "Created my first website folder and files directly in Cursor.",
+          "Linked HTML and CSS to control both structure and style.",
+          "Used Cursor to restyle my site with a bubbly color palette.",
+          "Added my real headshot for the profile photo.",
+          "Wired up LinkedIn and Slack links in the Contact section.",
+          "Removed the manual learning log—Cursor now updates it for me as I learn.",
+        ];
+
+        function loadList(key, fallback) {
+          try {
+            const raw = localStorage.getItem(key);
+            if (!raw) {
+              return fallback;
+            }
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed) && parsed.length) {
+              return parsed;
+            }
+            return [];
+          } catch (e) {
+            return [];
+          }
+        }
+
+        function saveList(key, items) {
+          try {
+            localStorage.setItem(key, JSON.stringify(items));
+          } catch (e) {
+            // ignore storage errors
+          }
+        }
+
+        function renderList(listId, items, emptyText) {
+          const list = document.getElementById(listId);
+          if (!list) return;
+          list.innerHTML = "";
+          if (!items.length) {
+            const li = document.createElement("li");
+            li.textContent = emptyText;
+            list.appendChild(li);
+            return;
+          }
+          items.forEach((text) => {
+            const li = document.createElement("li");
+            li.textContent = text;
+            list.appendChild(li);
+          });
+        }
+
+        function setupForm(options) {
+          const { inputId, buttonId, key, items, listId, emptyText } = options;
+          const input = document.getElementById(inputId);
+          const button = document.getElementById(buttonId);
+          if (!input || !button) return;
+
+          function addItem() {
+            const value = input.value.trim();
+            if (!value) return;
+            const updated = [value, ...items];
+            items.length = 0;
+            updated.forEach((x) => items.push(x));
+            saveList(key, items);
+            renderList(listId, items, emptyText);
+            input.value = "";
+          }
+
+          button.addEventListener("click", addItem);
+          input.addEventListener("keydown", (event) => {
+            if (event.key === "Enter") {
+              event.preventDefault();
+              addItem();
+            }
+          });
+        }
+
+        renderList(
+          "learning-list",
+          LEARNINGS,
+          "No entries yet — the learning journey is just beginning."
+        );
+
+        const suggestions = loadList(SUGGESTIONS_KEY, [
+          "Try building a simple landing page for a lead magnet and embed an email form.",
+        ]);
+        renderList(
+          "suggestions-list",
+          suggestions,
+          "No suggestions yet — add one and I’ll start testing."
+        );
+        setupForm({
+          inputId: "new-suggestion",
+          buttonId: "add-suggestion-btn",
+          key: SUGGESTIONS_KEY,
+          items: suggestions,
+          listId: "suggestions-list",
+          emptyText: "No suggestions yet — add one and I’ll start testing.",
+        });
+      })();
+    </script>
+  </body>
+</html>
